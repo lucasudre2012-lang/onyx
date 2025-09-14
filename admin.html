@@ -1,0 +1,80 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Game Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+    .toolbar input[type="file"]{display:none}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    @media(max-width:900px){.row{grid-template-columns:1fr}}
+    .code{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;background:#0b1020;color:#d1e3ff;border-radius:12px;padding:12px;overflow:auto}
+    #login{display:flex;gap:8px;margin:12px 0}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <h1>🔐 Admin — Game Shop</h1>
+    <nav><a href="index.html">← Retour boutique</a></nav>
+  </header>
+
+  <main class="wrap">
+    <section id="auth">
+      <div id="login">
+        <input id="pwd" type="password" placeholder="Mot de passe admin">
+        <button id="btnLogin" class="btn">Se connecter</button>
+      </div>
+      <p class="muted">Mot de passe par défaut : <code>admin123</code> (modifiable dans <code>admin.js</code>).</p>
+      <hr>
+    </section>
+
+    <section id="adminPanel" style="display:none">
+      <div class="toolbar">
+        <button id="loadFromSite" class="btn secondary">Charger depuis le site</button>
+        <label class="btn secondary">
+          Importer JSON
+          <input id="fileInput" type="file" accept="application/json">
+        </label>
+        <button id="addItem" class="btn">Ajouter un jeu</button>
+        <button id="exportJson" class="btn">Exporter JSON</button>
+      </div>
+
+      <table class="table" id="table">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Nom</th>
+            <th>Prix (€)</th>
+            <th>Tags</th>
+            <th>Description</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+
+      <h3>📦 Comment publier les changements ?</h3>
+      <ol>
+        <li>Clique <strong>Exporter JSON</strong> pour télécharger <code>products.json</code>.</li>
+        <li>Sur GitHub, remplace le fichier <code>products.json</code> du repo par le nouveau.</li>
+        <li>GitHub Pages mettra le site à jour automatiquement.</li>
+      </ol>
+
+      <details>
+        <summary>Astuce : changer le mot de passe</summary>
+        <p>Dans <code>admin.js</code>, modifie la constante <code>ADMIN_PASSWORD</code>.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> Game Shop — Admin</small>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

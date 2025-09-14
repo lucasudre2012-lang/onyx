@@ -1,0 +1,35 @@
+[
+  {
+    "id": "game_pixel_runner",
+    "name": "Pixel Runner",
+    "price": 10.0,
+    "image": "images/pixel-runner.png",
+    "tags": [
+      "arcade",
+      "runner"
+    ],
+    "description": "Cours, saute les obstacles et va le plus loin possible !"
+  },
+  {
+    "id": "game_space_shooter",
+    "name": "Space Shooter",
+    "price": 10.0,
+    "image": "images/space-shooter.png",
+    "tags": [
+      "shoot'em up",
+      "retro"
+    ],
+    "description": "Affronte des vagues d’ennemis dans l’espace infini."
+  },
+  {
+    "id": "game_puzzle_box",
+    "name": "Puzzle Box",
+    "price": 10.0,
+    "image": "images/puzzle-box.png",
+    "tags": [
+      "puzzle",
+      "logique"
+    ],
+    "description": "Résous des énigmes malines pour terminer chaque niveau."
+  }
+]

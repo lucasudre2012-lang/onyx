@@ -1,0 +1,55 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>🎮 Game Shop</h1>
+    <nav>
+      <a href="index.html">Boutique</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Des mini‑jeux à la demande</h2>
+      <p>Choisis ton jeu, ajoute au panier et commande en 1 minute.</p>
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="Rechercher un jeu…">
+      </div>
+    </section>
+
+    <section id="products" class="grid"></section>
+  </main>
+
+  <aside id="cartPanel" class="cart">
+    <div class="cart-header">
+      <h3>🧺 Panier</h3>
+      <button id="closeCart" title="Fermer">×</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="line">
+        <span>Total</span>
+        <strong id="cartTotal">0,00 €</strong>
+      </div>
+      <button id="checkoutBtn">Commander</button>
+      <p class="muted">Le paiement se fait après confirmation (email ou PayPal.me).</p>
+    </div>
+  </aside>
+
+  <button id="openCart" class="floating-cart">🧺</button>
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> Game Shop — Fait avec ♥</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
