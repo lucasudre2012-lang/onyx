@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cmd_arcade_classique",
+    "name": "Arcade classique",
+    "price": 10.0,
+    "image": "images/cmd-arcade.png",
+    "tags": [
+      "commande",
+      "arcade",
+      "rapide"
+    ],
+    "description": "Un jeu arcade simple et fun (score, vagues, power-ups optionnels)."
+  },
+  {
+    "id": "cmd_plateformer",
+    "name": "Plateformer 2D",
+    "price": 10.0,
+    "image": "images/cmd-plateformer.png",
+    "tags": [
+      "commande",
+      "plateforme",
+      "pixel art"
+    ],
+    "description": "Saute, évite les pièges et collecte des objets sur mesure."
+  },
+  {
+    "id": "cmd_space_shooter",
+    "name": "Shooter spatial",
+    "price": 10.0,
+    "image": "images/cmd-shooter.png",
+    "tags": [
+      "commande",
+      "shoot'em up",
+      "retro"
+    ],
+    "description": "Affronte des vagues d’ennemis — bosses, patterns et upgrades."
+  },
+  {
+    "id": "cmd_puzzle",
+    "name": "Puzzle / logique",
+    "price": 10.0,
+    "image": "images/cmd-puzzle.png",
+    "tags": [
+      "commande",
+      "puzzle",
+      "logique"
+    ],
+    "description": "Énigmes personnalisées et mécaniques adaptées à tes idées."
+  }
+]

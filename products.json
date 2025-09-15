@@ -1,35 +1,50 @@
 [
   {
-    "id": "game_pixel_runner",
-    "name": "Pixel Runner",
+    "id": "cmd_arcade_classique",
+    "name": "Arcade classique",
     "price": 10.0,
-    "image": "images/pixel-runner.png",
+    "image": "images/cmd-arcade.png",
     "tags": [
+      "commande",
       "arcade",
-      "runner"
+      "rapide"
     ],
-    "description": "Cours, saute les obstacles et va le plus loin possible !"
+    "description": "Un jeu arcade simple et fun (score, vagues, power-ups optionnels)."
   },
   {
-    "id": "game_space_shooter",
-    "name": "Space Shooter",
+    "id": "cmd_plateformer",
+    "name": "Plateformer 2D",
     "price": 10.0,
-    "image": "images/space-shooter.png",
+    "image": "images/cmd-plateformer.png",
     "tags": [
+      "commande",
+      "plateforme",
+      "pixel art"
+    ],
+    "description": "Saute, évite les pièges et collecte des objets sur mesure."
+  },
+  {
+    "id": "cmd_space_shooter",
+    "name": "Shooter spatial",
+    "price": 10.0,
+    "image": "images/cmd-shooter.png",
+    "tags": [
+      "commande",
       "shoot'em up",
       "retro"
     ],
-    "description": "Affronte des vagues d’ennemis dans l’espace infini."
+    "description": "Affronte des vagues d’ennemis — bosses, patterns et upgrades."
   },
   {
-    "id": "game_puzzle_box",
-    "name": "Puzzle Box",
+    "id": "cmd_puzzle",
+    "name": "Puzzle / logique",
     "price": 10.0,
-    "image": "images/puzzle-box.png",
+    "image": "images/cmd-puzzle.png",
     "tags": [
+      "commande",
       "puzzle",
       "logique"
     ],
-    "description": "Résous des énigmes malines pour terminer chaque niveau."
+    "description": "Énigmes personnalisées et mécaniques adaptées à tes idées."
   }
 ]
